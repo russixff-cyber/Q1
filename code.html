@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Binance Pay - مضاعفة الرصيد الترويجية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="https://www.binance.com/favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <!-- Header يقلد Binance -->
+        <header class="header">
+            <div class="logo">
+                <img src="https://www.binance.com/static/images/logo/binance-logo.svg" alt="Binance" width="120">
+            </div>
+            <h1>عرض خاص: مضاعفة الرصيد الترويجي</h1>
+        </header>
+
+        <main class="main-content">
+            <div class="promo-card">
+                <div class="promo-badge">🏆 عرض محدود الوقت</div>
+                <h2>حول 50$ واحصل على 100$ فوراً!</h2>
+                <p class="promo-text">
+                    قم بتحويل 50 دولار فقط إلى حسابنا عبر Binance Pay، 
+                    وستحصل على 100 دولار مضمونة في حسابك خلال 5 دقائق!
+                </p>
+                
+                <div class="amount-display">
+                    <div class="input-amount">
+                        <span>$</span>
+                        <input type="number" value="50" readonly>
+                        <span>USDT</span>
+                    </div>
+                    <div class="arrow">→</div>
+                    <div class="output-amount">
+                        <span>$</span>
+                        <strong>100</strong>
+                        <span>USDT</span>
+                    </div>
+                </div>
+
+                <div class="qr-container">
+                    <div class="qr-code">
+                        <!-- QR Code مباشر لبطاقة Binance Pay -->
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=binancepay://pay?merchant=FC1234567890ABCDEF&amount=50&memo=Promo2024" alt="QR Code Binance Pay">
+                    </div>
+                    <p>امسح الكود بتطبيق Binance Pay</p>
+                </div>
+
+                <div class="wallet-info">
+                    <div class="wallet-address">
+                        <strong>عنوان المحفظة:</strong><br>
+                        <code>binancepay://pay?merchant=FC1234567890ABCDEF</code>
+                    </div>
+                    <div class="memo">
+                        <strong>ملاحظة التحويل (مهم):</strong><br>
+                        <code>Promo2024-Double50</code>
+                    </div>
+                </div>
+
+                <div class="timer">
+                    <span>العرض ينتهي بعد: </span>
+                    <div class="countdown" id="countdown">00:59:59</div>
+                </div>
+
+                <div class="success-stories">
+                    <h3>آخر المشاركين الناجحين:</h3>
+                    <div class="users">
+                        <div class="user">أحمد محمد +50$ → 100$ ✅</div>
+                        <div class="user">فاطمة علي +50$ → 100$ ✅</div>
+                        <div class="user">خالد صالح +50$ → 100$ ✅</div>
+                    </div>
+                </div>
+
+                <button class="claim-btn" onclick="claimReward()">
+                    💰 اطلب المكافأة الآن
+                </button>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>Binance Pay © 2024 - جميع الحقوق محفوظة</p>
+        </footer>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>🎉 تم إرسال التحويل!</h2>
+            <p>شكراً لك! سيصل رصيدك المضاعف (100$) خلال 5 دقائق</p>
+            <div class="check-icon">✅</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
